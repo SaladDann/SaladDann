@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T01:04:41.717275+00:00",
+  "generated_at": "2026-12-05T07:44:23.724984+00:00",
   "username": "SaladDann",
   "stats": {
-    "commits_year": 98,
+    "commits_year": 102,
     "repos": 4,
     "prs": 1,
     "issues": 0,
@@ -10,10 +10,10 @@
     "stars_received": 0
   },
   "streak": {
-    "total_contributions": 102,
+    "total_contributions": 106,
     "date_range": "May 13, 2025 - Present",
-    "current_streak": 1,
-    "current_date": "Dec 3",
+    "current_streak": 2,
+    "current_date": "Dec 4",
     "longest_streak": 5,
     "longest_range": "Nov 17 - Nov 21"
   },
@@ -21,22 +21,22 @@
     {
       "name": "Python",
       "bytes": 202457,
-      "percent": 34.1
+      "percent": 34.0
     },
     {
       "name": "Astro",
-      "bytes": 123116,
-      "percent": 20.7
+      "bytes": 124493,
+      "percent": 20.9
     },
     {
       "name": "TypeScript",
-      "bytes": 101388,
-      "percent": 17.1
+      "bytes": 102216,
+      "percent": 17.2
     },
     {
       "name": "Kotlin",
       "bytes": 85405,
-      "percent": 14.4
+      "percent": 14.3
     },
     {
       "name": "Dart",
@@ -45,16 +45,11 @@
     },
     {
       "name": "Otros",
-      "bytes": 519,
+      "bytes": 435,
       "percent": 0.1
     }
   ],
   "recent_25_days": [
-    {
-      "date": "2026-11-10",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
     {
       "date": "2026-11-11",
       "contributionCount": 0,
@@ -167,11 +162,16 @@
     },
     {
       "date": "2026-12-03",
-      "contributionCount": 4,
+      "contributionCount": 5,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
       "date": "2026-12-04",
+      "contributionCount": 3,
+      "contributionLevel": "FIRST_QUARTILE"
+    },
+    {
+      "date": "2026-12-05",
       "contributionCount": 0,
       "contributionLevel": "NONE"
     }
@@ -2190,11 +2190,16 @@
         },
         {
           "date": "2026-12-03",
-          "contributionCount": 4,
+          "contributionCount": 5,
           "contributionLevel": "FIRST_QUARTILE"
         },
         {
           "date": "2026-12-04",
+          "contributionCount": 3,
+          "contributionLevel": "FIRST_QUARTILE"
+        },
+        {
+          "date": "2026-12-05",
           "contributionCount": 0,
           "contributionLevel": "NONE"
         }
