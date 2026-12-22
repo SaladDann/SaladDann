@@ -27,32 +27,26 @@
     stroke-width="1" />
 
   <g transform="translate(109.8, 56)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3.5; 0,0" dur="3.20s" begin="0.00s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" />
-      <polygon points="0.0,-16.0 15.2,-23.6 30.4,-16.0 15.2,-8.4" fill="#8B6BB7" />
-      <polygon points="0.0,-16.0 15.2,-8.4 15.2,7.6 0.0,0.0" fill="#745999" />
-      <polygon points="15.2,-8.4 30.4,-16.0 30.4,0.0 15.2,7.6" fill="#5e487c" />
-      <ellipse cx="15.2" cy="-16.0" rx="2.4" ry="1.3" fill="#1e293b" fill-opacity="0.55" />
-    </g>
+    <polygon points="0.0,0.0 15.2,-7.6 30.4,0.0 15.2,7.6" fill="#768390" fill-opacity="0.16" />
     <polygon points="18.0,9.0 33.2,1.4000000000000004 48.4,9.0 33.2,16.6" fill="#768390" fill-opacity="0.16" />
     <polygon points="36.0,18.0 51.2,10.4 66.4,18.0 51.2,25.6" fill="#768390" fill-opacity="0.16" />
     <polygon points="54.0,27.0 69.2,19.4 84.4,27.0 69.2,34.6" fill="#768390" fill-opacity="0.16" />
     <polygon points="72.0,36.0 87.2,28.4 102.4,36.0 87.2,43.6" fill="#768390" fill-opacity="0.16" />
-    <polygon points="-18.0,9.0 -2.8000000000000007,1.4000000000000004 12.399999999999999,9.0 -2.8000000000000007,16.6" fill="#768390" fill-opacity="0.16" />
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5.5; 0,0" dur="3.20s" begin="1.25s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" />
+      <polygon points="-18.0,-14.0 -2.8000000000000007,-21.6 12.399999999999999,-14.0 -2.8000000000000007,-6.399999999999999" fill="#3DA372" />
+      <polygon points="-18.0,-14.0 -2.8000000000000007,-6.399999999999999 -2.8000000000000007,16.6 -18.0,9.0" fill="#33885f" />
+      <polygon points="-2.8000000000000007,-6.399999999999999 12.399999999999999,-14.0 12.399999999999999,9.0 -2.8000000000000007,16.6" fill="#296e4d" />
+      <polygon points="-2.8,-16.6 1.6000000000000005,-14.0 -2.8,-11.4 -7.2,-14.0" fill="none" stroke="#1e293b" stroke-opacity="0.55" stroke-width="1.15" />
+    </g>
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3.5; 0,0" dur="3.48s" begin="1.50s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" />
-      <polygon points="0.0,-5.0 15.2,-12.6 30.4,-5.0 15.2,2.6000000000000014" fill="#D97B54" />
-      <polygon points="0.0,-5.0 15.2,2.6000000000000014 15.2,25.6 0.0,18.0" fill="#b66746" />
-      <polygon points="15.2,2.6000000000000014 30.4,-5.0 30.4,18.0 15.2,25.6" fill="#935339" />
-      <ellipse cx="15.2" cy="-5.0" rx="3.6" ry="2.0" fill="none" stroke="#1e293b" stroke-opacity="0.55" stroke-width="1.15" />
+      <polygon points="0.0,2.0 15.2,-5.6 30.4,2.0 15.2,9.600000000000001" fill="#2E86AB" />
+      <polygon points="0.0,2.0 15.2,9.600000000000001 15.2,25.6 0.0,18.0" fill="#26708f" />
+      <polygon points="15.2,9.600000000000001 30.4,2.0 30.4,18.0 15.2,25.6" fill="#1f5b74" />
+      <path d="M 12.799999999999999 3.4 L 16.2 0.10000000000000009 M 14.7 3.9 L 18.099999999999998 0.6000000000000001" stroke="#1e293b" stroke-opacity="0.55" stroke-width="1.15" stroke-linecap="round" />
     </g>
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4.5; 0,0" dur="3.76s" begin="0.00s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" />
-      <polygon points="18.0,11.0 33.2,3.3999999999999986 48.4,11.0 33.2,18.6" fill="#3DA372" />
-      <polygon points="18.0,11.0 33.2,18.6 33.2,34.6 18.0,27.0" fill="#33885f" />
-      <polygon points="33.2,18.6 48.4,11.0 48.4,27.0 33.2,34.6" fill="#296e4d" />
-      <polygon points="33.2,8.4 37.6,11.0 33.2,13.6 28.800000000000004,11.0" fill="none" stroke="#1e293b" stroke-opacity="0.55" stroke-width="1.15" />
-    </g>
+    <polygon points="18.0,27.0 33.2,19.4 48.4,27.0 33.2,34.6" fill="#768390" fill-opacity="0.16" />
     <polygon points="36.0,36.0 51.2,28.4 66.4,36.0 51.2,43.6" fill="#768390" fill-opacity="0.16" />
     <polygon points="54.0,45.0 69.2,37.4 84.4,45.0 69.2,52.6" fill="#768390" fill-opacity="0.16" />
     <polygon points="-36.0,18.0 -20.8,10.4 -5.600000000000001,18.0 -20.8,25.6" fill="#768390" fill-opacity="0.16" />
